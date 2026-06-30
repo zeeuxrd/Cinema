@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maxeene Film Foundation</title>
+  <meta name="description" content="Maxeene Film Foundation showcases curated cinematic works and visual narratives. Experience modern independent cinema, documentaries, and digital exhibits in Vue cinemas.">
+  <!-- Google Fonts: Syne for editorial headings, Inter for clean layout text -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Custom Cursor for premium interactivity -->
+  <div class="custom-cursor" id="custom-cursor"></div>
+  <div class="custom-cursor-dot" id="custom-cursor-dot"></div>
+
+  <!-- Main layout grid -->
+  <div class="site-container">
+    
+    <!-- Grid Lines for editorial aesthetic -->
+    <div class="grid-line vertical-1"></div>
+    <div class="grid-line vertical-2"></div>
+    
+    <!-- Header -->
+    <header class="site-header">
+      <div class="header-col brand">
+        <a href="#" class="logo-link" id="header-logo">
+          <span class="brand-name">MAXEENE</span>
+          <span class="brand-sub">FILM FOUNDATION</span>
+        </a>
+      </div>
+      <div class="header-col category">
+        <span class="category-label">(01) COUTURE</span>
+      </div>
+      <div class="header-col action">
+        <button class="menu-btn" id="menu-toggle-btn" aria-label="Open navigation menu">
+          <span class="menu-btn-text">MENU</span>
+          <span class="menu-btn-icon">
+            <span class="line"></span>
+            <span class="line"></span>
+            <span class="line"></span>
+          </span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Top Border Line -->
+    <div class="horizontal-line"></div>
+
+    <!-- Hero / Intro Row -->
+    <section class="hero-section">
+      <div class="hero-col-left"></div>
+      <div class="hero-col-center"></div>
+      <div class="hero-col-right">
+        <p class="hero-text">See the latest films and live events in 2D and 3D at Vue cinemas.</p>
+      </div>
+    </section>
+
+    <!-- Interactive Films List -->
+    <main class="films-list" id="films-list">
+      
+      <!-- Film Row 1 -->
+      <article class="film-row active" data-index="0" data-poster="images/assets/movie_1.jpg">
+        <div class="horizontal-line row-top-line"></div>
+        <div class="row-content">
+          <div class="row-col title-col">
+            <h2 class="film-title">I LOVE LA</h2>
+          </div>
+          <div class="row-col center-spacer">
+            <!-- Center spacing reserved for absolute central poster positioning -->
+          </div>
+          <div class="row-col quote-col">
+            <span class="film-quote">“A NEW SERIES FROM RACHEL SENNOTT”</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Film Row 2 -->
+      <article class="film-row" data-index="1" data-poster="images/assets/movie_2.jpg">
+        <div class="horizontal-line row-top-line"></div>
+        <div class="row-content">
+          <div class="row-col title-col">
+            <h2 class="film-title">LOST HOPE</h2>
+          </div>
+          <div class="row-col center-spacer"></div>
+          <div class="row-col quote-col">
+            <span class="film-quote">“I WILL JUST STARE AND WAIT”</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Film Row 3 -->
+      <article class="film-row" data-index="2" data-poster="images/assets/movie_3.jpg">
+        <div class="horizontal-line row-top-line"></div>
+        <div class="row-content">
+          <div class="row-col title-col">
+            <h2 class="film-title">THE GRADUATES</h2>
+          </div>
+          <div class="row-col center-spacer"></div>
+          <div class="row-col quote-col">
+            <span class="film-quote">“MINA SUNDWALL IS RIVETING”</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Film Row 4 -->
+      <article class="film-row" data-index="3" data-poster="images/assets/movie_4.jpg">
+        <div class="horizontal-line row-top-line"></div>
+        <div class="row-content">
+          <div class="row-col title-col">
+            <h2 class="film-title">BLACK WIDOW</h2>
+          </div>
+          <div class="row-col center-spacer"></div>
+          <div class="row-col quote-col">
+            <span class="film-quote">“IN DOLBY CINEMA, MAY 1”</span>
+          </div>
+        </div>
+        <div class="horizontal-line row-bottom-line"></div>
+      </article>
+
+    </main>
+
+    <!-- Center Poster Display Column -->
+    <!-- This container floats overlay-style over the grid's center column -->
+    <div class="poster-display-container" id="poster-display-container">
+      <div class="poster-frame">
+        <img src="images/assets/movie_1.jpg" alt="I Love LA" class="poster-img active" data-index="0">
+        <img src="images/assets/movie_2.jpg" alt="Lost Hope" class="poster-img" data-index="1">
+        <img src="images/assets/movie_3.jpg" alt="The Graduates" class="poster-img" data-index="2">
+        <img src="images/assets/movie_4.jpg" alt="Black Widow" class="poster-img" data-index="3">
+        <div class="poster-glare"></div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="footer-col left">
+        <span class="footer-note">© 2026 MAXEENE</span>
+      </div>
+      <div class="footer-col center">
+        <span class="footer-scroll-hint">HOVER TO DISCOVER</span>
+      </div>
+      <div class="footer-col right">
+        <a href="#" class="footer-link">ARCHIVE</a>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Elegant Fullscreen Menu Overlay -->
+  <div class="menu-overlay" id="menu-overlay" aria-hidden="true">
+    <button class="close-menu-btn" id="menu-close-btn" aria-label="Close navigation menu">CLOSE ✕</button>
+    <div class="menu-grid-lines">
+      <div class="grid-line vertical-1"></div>
+      <div class="grid-line vertical-2"></div>
+    </div>
+    <nav class="menu-nav">
+      <ul class="menu-links">
+        <li><a href="#" class="menu-link-item" data-text="HOME">HOME</a></li>
+        <li><a href="#" class="menu-link-item" data-text="FILMS">FILMS</a></li>
+        <li><a href="#" class="menu-link-item" data-text="COUTURE">COUTURE</a></li>
+        <li><a href="#" class="menu-link-item" data-text="FOUNDATION">FOUNDATION</a></li>
+        <li><a href="#" class="menu-link-item" data-text="CONTACT">CONTACT</a></li>
+      </ul>
+    </nav>
+    <div class="menu-footer">
+      <div class="menu-footer-col">
+        <p>MAXEENE FILM FOUNDATION</p>
+        <p>LONDON / NEW YORK / TOKYO</p>
+      </div>
+      <div class="menu-footer-col social-links">
+        <a href="#">INSTAGRAM</a>
+        <a href="#">VIMEO</a>
+        <a href="#">TWITTER</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile Bottom Sheet Drawer -->
+  <div class="bottom-sheet" id="bottom-sheet" aria-hidden="true">
+    <div class="bottom-sheet-backdrop" id="bottom-sheet-backdrop"></div>
+    <div class="bottom-sheet-content">
+      <div class="bottom-sheet-drag-handle"></div>
+      <button class="bottom-sheet-close" id="bottom-sheet-close-btn" aria-label="Close details">✕</button>
+      <div class="bottom-sheet-body">
+        <div class="bottom-sheet-poster-container">
+          <div class="bottom-sheet-poster-frame">
+            <img src="" alt="Film poster details" class="bottom-sheet-poster-img" id="bottom-sheet-poster">
+          </div>
+        </div>
+        <div class="bottom-sheet-details">
+          <h3 class="bottom-sheet-title" id="bottom-sheet-title"></h3>
+          <p class="bottom-sheet-quote" id="bottom-sheet-quote"></p>
+          <p class="bottom-sheet-desc">Curated showcase from the Maxeene Film Foundation. Now screening in selected Vue cinemas.</p>
+          <a href="#" class="bottom-sheet-action-btn">BOOK TICKETS</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
